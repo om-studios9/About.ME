@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OM STUDIOS | Professional Editor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Inter:wght@300;400;600&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #050505;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        .editor-bg {
+            background: linear-gradient(to bottom, rgba(5, 5, 5, 0.85), rgba(5, 5, 5, 0.95)),
+                        url('https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?q=80&w=2000&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .heading-font { font-family: 'Syncopate', sans-serif; }
+
+        .service-card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(12px);
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            border-color: #25d366; /* WhatsApp Green Glow */
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .contact-btn {
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 10px;
+            font-weight: 700;
+        }
+
+        .insta-hover:hover { color: #E1306C; }
+        .wa-hover:hover { color: #25D366; }
+    </style>
+</head>
+<body class="editor-bg">
+
+    <!-- Navbar -->
+    <nav class="flex justify-between items-center p-8 max-w-7xl mx-auto">
+        <div class="heading-font text-xl font-bold tracking-tighter text-white">OM STUDIOS</div>
+        <div class="flex space-x-6">
+            <a href="https://instagram.com/lowkeyomm" target="_blank" class="insta-hover text-xl transition"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/917990133529" target="_blank" class="wa-hover text-xl transition"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="min-h-[70vh] flex flex-col justify-center items-center text-center px-6">
+        <h1 class="heading-font text-4xl md:text-8xl font-bold mb-6 leading-tight tracking-tighter">
+            OM <span class="text-gray-500">STUDIOS</span>
+        </h1>
+        <p class="max-w-2xl text-gray-400 text-sm md:text-base leading-relaxed tracking-wide mb-8">
+            High-end Video Editing & Instagram Account Management. <br>
+            Specializing in luxury brand aesthetics and viral content growth.
+        </p>
+        <div class="flex flex-wrap justify-center gap-4">
+            <a href="https://wa.me/917990133529" class="contact-btn bg-white text-black px-8 py-4 rounded-sm hover:bg-gray-200">
+                Contact via WhatsApp
+            </a>
+            <a href="https://instagram.com/lowkeyomm" class="contact-btn border border-white/20 px-8 py-4 rounded-sm hover:bg-white/10">
+                Follow @lowkeyomm
+            </a>
+        </div>
+    </section>
+
+    <!-- Workflow Section -->
+    <section class="py-20 px-6 max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-12">
+            <div>
+                <h2 class="heading-font text-xl mb-10 text-gray-400 tracking-[0.3em]">SERVICES</h2>
+                <div class="space-y-10">
+                    <div class="flex gap-4">
+                        <span class="text-gray-600 font-bold">01</span>
+                        <div>
+                            <h4 class="font-bold uppercase tracking-widest mb-2 text-sm">Clip-to-Edit Workflow</h4>
+                            <p class="text-gray-500 text-sm leading-relaxed">Send your raw clips, and I handle the creative direction, transitions, and sound design to make it Reel-ready.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <span class="text-gray-600 font-bold">02</span>
+                        <div>
+                            <h4 class="font-bold uppercase tracking-widest mb-2 text-sm">iPhone X Cinematography</h4>
+                            <p class="text-gray-500 text-sm leading-relaxed">I can shoot and edit cinematic content personally using my professional iPhone X setup.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <span class="text-gray-600 font-bold">03</span>
+                        <div>
+                            <h4 class="font-bold uppercase tracking-widest mb-2 text-sm">Consistent Management</h4>
+                            <p class="text-gray-500 text-sm leading-relaxed">Regular posting of Posts & Reels according to your brand's specific timeline and schedule.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Experience / Social Proof -->
+            <div class="space-y-6">
+                <h2 class="heading-font text-xl mb-10 text-gray-400 tracking-[0.3em]">PORTFOLIO</h2>
+                
+                <div class="service-card p-8 rounded-lg border-l-2 border-white">
+                    <h3 class="text-xl font-bold mb-1 italic">Instyle Furniture World</h3>
+                    <p class="text-[10px] text-gray-500 uppercase tracking-widest mb-4">Instagram Handling & Content Lead</p>
+                    <a href="https://instagram.com/instyle_furniture_world" target="_blank" class="text-xs font-bold border-b border-gray-700 pb-1 hover:text-white transition">VIEW LIVE FEED</a>
+                </div>
+
+                <div class="service-card p-8 rounded-lg">
+                    <h3 class="text-xl font-bold mb-1">Vadify.in</h3>
+                    <p class="text-[10px] text-gray-500 uppercase tracking-widest mb-4">Sole Video Editor</p>
+                    <p class="text-sm text-gray-500">Managing total post-production and visual delivery for the agency.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Footer -->
+    <section class="py-32 text-center">
+        <h2 class="heading-font text-2xl md:text-4xl mb-12 tracking-tighter">LET'S CREATE SOMETHING <br> <span class="text-gray-500">EXCEPTIONAL.</span></h2>
+        <div class="flex justify-center space-x-12">
+            <a href="https://wa.me/917990133529" target="_blank" class="group">
+                <p class="text-[10px] text-gray-600 uppercase tracking-widest mb-2 group-hover:text-white transition">WhatsApp</p>
+                <p class="text-lg font-light">+91 79901 33529</p>
+            </a>
+            <a href="https://instagram.com/lowkeyomm" target="_blank" class="group">
+                <p class="text-[10px] text-gray-600 uppercase tracking-widest mb-2 group-hover:text-white transition">Instagram</p>
+                <p class="text-lg font-light">@lowkeyomm</p>
+            </a>
+        </div>
+    </section>
+
+    <footer class="p-10 text-center text-gray-700 text-[10px] uppercase tracking-[0.5em] border-t border-white/5">
+        &copy; 2026 OM STUDIOS // VADODARA, GUJARAT
+    </footer>
+
+</body>
+</html>
